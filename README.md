@@ -12,7 +12,7 @@
 [![OpenAI](https://img.shields.io/badge/AI-OpenAI-412991?logo=openai)](https://openai.com/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?logo=tailwind-css)](https://tailwindcss.com/)
 
-[Demo Video](#-demo) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Architecture](#-architecture) · [Known Limitations](#-known-limitations) · [Local Setup](#-local-setup)
+[Demo requirements](#-demo) · [Features](#-features) · [Tech Stack](#-tech-stack) · [Architecture](#-architecture) · [Known Limitations](#-known-limitations) · [Local Setup](#-local-setup)
 
 </div>
 
@@ -20,9 +20,7 @@
 
 ## 🎬 Demo
 
-> Live testing requires a Meta-approved app + added test users (see [Known Limitations](#-known-limitations) below), so the fastest way to see it in action is the walkthrough video.
-
-**▶️ [Watch the demo video](#)** — connecting an Instagram account, building an automation, and seeing a live comment trigger a DM.
+Live testing requires a Meta developer app and an authorized tester account. See [Known Limitations](#-known-limitations) for the current integration status.
 
 **🔗 Source code:** [github.com/AnasNihal/Matirial-ui](https://github.com/AnasNihal/Matirial-ui)
 
@@ -95,8 +93,8 @@ src/
 
 Being upfront about this rather than shipping a broken "Live Demo" button:
 
-- **Meta App Review**: this app hasn't gone through Meta's App Review process (requires business verification and can take weeks), so it's running in Development Mode — only Instagram accounts explicitly added as testers in the Meta App Dashboard can complete OAuth. That's why there's no public live demo; watch the video instead.
-- **Token refresh**: long-lived token exchange and automatic refresh is partially implemented — see the demo video for a working connected-account flow.
+- **Meta App Review**: this app hasn't gone through Meta's App Review process (requires business verification and can take weeks), so it's running in Development Mode — only Instagram accounts explicitly added as testers in the Meta App Dashboard can complete OAuth. That's why there's no public live demo..
+- **Token refresh**: long-lived token exchange and automatic refresh is partially implemented.
 - **Single-page webhook binding**: the current webhook handler is wired to one Facebook Page ID rather than resolving it dynamically per connected account.
 
 Fixing the above is on the roadmap — see [Issues](https://github.com/AnasNihal/Matirial-ui/issues).
